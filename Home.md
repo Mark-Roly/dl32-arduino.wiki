@@ -1,5 +1,7 @@
 # Welcome to the DL32 Smart Lock Controller wiki!
-<img src="https://github.com/user-attachments/assets/6a5f2e2c-74d3-4efc-a839-0b35f6f8ad7f" alt="DL32-S3 Unit" width="200"/>
+
+<img src="https://github.com/user-attachments/assets/6a5f2e2c-74d3-4efc-a839-0b35f6f8ad7f" alt="DL32-S3 Unit" width="300"/>
+
 ***
 2025-01-08 - Please note that migrating content from the legacy pdf manual to the wiki is an ongoing effort.
 Below is the Contents list of pages that will be added in coming days.
