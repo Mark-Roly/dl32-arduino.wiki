@@ -1,50 +1,41 @@
-# Welcome to the DL32 Smart Lock Controller wiki!
+# DL32-S3 Smart Lock Controller — Wiki
 
-<img src="https://github.com/user-attachments/assets/6a5f2e2c-74d3-4efc-a839-0b35f6f8ad7f" alt="DL32-S3 Unit" width="300"/>
+Welcome to the documentation for the **DL32-S3**, the newest iteration of the DL32 series of open-source smart door lock controllers. Built around the ESP32-S3-based Wemos S3 Mini board, the DL32-S3 supports both Wi-Fi-connected and standalone offline operation.
 
-***
-2025-01-08 - Please note that migrating content from the legacy pdf manual to the wiki is an ongoing effort.
-Below is the Contents list of pages that will be added in coming days.
-***
-## Contents
+This wiki is derived from the official DL32-S3 User Manual (last updated 2026-05-24).
 
-* Introduction
-* Features
-* PCB Layout
-* 5v Power Selector Switch
-* Main Header Pinout
-* Compatible Accessories
-  * Exit Button
-  * 12v Electric Door Strike
-  * Wiegand Reader
-  * Magnetic Door Sensor
-  * Micro SD Card
-  * 12v DC Power Supply
-* General Functions
-  * Exit Button
-  * Doorbell
-  * Add a New Key
-  * Upload Configuration from SD card
-  * Purge Stored Keys
-  * Complete Factory Reset
-* DIP Switch settings
-* Network Configuration
-  * Transfer static addressing file to FFAT from SD Card
-  * Convert current dynamic IP addressing to static
-  * Static/Dynamic webUI indicator
-  * Removing static addressing
-* Accessing the Web User Interface
-* MQTT Schema
-* Control via commands
-  * Issuing Commands via Serial Terminal
-  * Issuing Commands via MQTT
-  * Issuing Commands via HTTP
-  * Command List
-* Firmware Updates
-  * Update Firmware using OTA (Recommended)
-  * Update Firmware using USB cable
-* Connection to Garage Opener Dry Connections
-* Integration with Home Assistant
-* Troubleshooting
-* Code repository on Github
-* 3rd Party Libraries Required
+## Getting Started
+
+- [[Hardware Overview|Hardware-Overview]] — PCB layout, power selector switch, and main header pinout
+- [[Compatible Accessories|Compatible-Accessories]] — exit buttons, door strikes, Wiegand readers, sensors, SD cards, power supplies
+- [[General Functions|General-Functions]] — exit button, doorbell, key management, Wi-Fi setup, SD config upload, factory reset
+- [[DIP Switch Settings|DIP-Switch-Settings]] — offline mode, fail-safe mode, silent mode, garage mode
+
+## Configuration & Connectivity
+
+- [[Network Configuration|Network-Configuration]] — static/dynamic IP addressing
+- [[Certificate Management|Certificate-Management]] — TLS certificates for MQTT
+- [[Web User Interface|Web-User-Interface]] — accessing the built-in web UI
+- [[Backup and Restore|Backup-and-Restore]] — full filesystem backup/restore
+- [[MQTT Schema|MQTT-Schema]] — topic structure for command/status/keys
+- [[FTP Access|FTP-Access]] — accessing internal files via FTP
+- [[Configuration Attributes|Configuration-Attributes]] — full reference of `dl32.json` settings
+
+## Control & Updates
+
+- [[Command Reference|Command-Reference]] — full list of serial/MQTT/HTTP commands
+- [[Firmware Updates|Firmware-Updates]] — OTA and USB update methods
+
+## Integrations
+
+- [[Garage Opener Integration|Garage-Opener-Integration]] — using a dry-contact relay for garage doors
+- [[Home Assistant Integration|Home-Assistant-Integration]] — MQTT lock/cover configuration examples
+
+## Help
+
+- [[Troubleshooting|Troubleshooting]] — common symptoms and fixes
+- [[Building from Source|Building-from-Source]] — required 3rd-party libraries and Arduino IDE setup
+
+---
+
+Source code: [github.com/Mark-Roly/dl32-arduino](https://github.com/Mark-Roly/dl32-arduino)
