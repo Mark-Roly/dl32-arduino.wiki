@@ -3,7 +3,7 @@
 **[Home](Home)**
 
 **Getting Started**
-- [Hardware Overview](Hardware-Overview)
+- [Hardware-Overview](Hardware-Overview)
 - [Compatible Accessories](Compatible-Accessories)
 - [General Functions](General-Functions)
 - [DIP Switch Settings](DIP-Switch-Settings)
