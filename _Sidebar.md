@@ -1,41 +1,30 @@
-### Contents
-* Introduction
-* Features
-* PCB Layout
-* 5v Power Selector Switch
-* Main Header Pinout
-* Compatible Accessories
-  * Exit Button
-  * 12v Electric Door Strike
-  * Wiegand Reader
-  * Magnetic Door Sensor
-  * Micro SD Card
-  * 12v DC Power Supply
-* General Functions
-  * Exit Button
-  * Doorbell
-  * Add a New Key
-  * Upload Configuration from SD card
-  * Purge Stored Keys
-  * Complete Factory Reset
-* DIP Switch settings
-* Network Configuration
-  * Transfer static addressing file to FFAT from SD Card
-  * Convert current dynamic IP addressing to static
-  * Static/Dynamic webUI indicator
-  * Removing static addressing
-* Accessing the Web User Interface
-* MQTT Schema
-* Control via commands
-  * Issuing Commands via Serial Terminal
-  * Issuing Commands via MQTT
-  * Issuing Commands via HTTP
-  * Command List
-* Firmware Updates
-  * Update Firmware using OTA (Recommended)
-  * Update Firmware using USB cable
-* Connection to Garage Opener Dry Connections
-* Integration with Home Assistant
-* Troubleshooting
-* Code repository on Github
-* 3rd Party Libraries Required
+### DL32-S3 Wiki
+
+**[Home](Home)**
+
+**Getting Started**
+- [Hardware Overview](Hardware-Overview)
+- [Compatible Accessories](Compatible-Accessories)
+- [General Functions](General-Functions)
+- [DIP Switch Settings](DIP-Switch-Settings)
+
+**Configuration & Connectivity**
+- [Network Configuration](Network-Configuration)
+- [Certificate Management](Certificate-Management)
+- [Web User Interface](Web-User-Interface)
+- [Backup and Restore](Backup-and-Restore)
+- [MQTT Schema](MQTT-Schema)
+- [FTP Access](FTP-Access)
+- [Configuration Attributes](Configuration-Attributes)
+
+**Control & Updates**
+- [Command Reference](Command-Reference)
+- [Firmware Updates](Firmware-Updates)
+
+**Integrations**
+- [Garage Opener Integration](Garage-Opener-Integration)
+- [Home Assistant Integration](Home-Assistant-Integration)
+
+**Help**
+- [Troubleshooting](Troubleshooting)
+- [Building from Source](Building-from-Source)
